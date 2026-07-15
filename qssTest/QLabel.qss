@@ -1,0 +1,113 @@
+
+QLabel#notice {
+    font-size: 12px;
+    color: grey;
+    border: 1px solid grey;
+    border-radius: 5px;
+}
+
+QLabel#trans {
+    font-size: 22px;
+    color: #FFFFFF;
+    border: 1px solid #FFFFFF;
+}
+
+QLineEdit#line{
+    font-size: 15px;
+    color: grey;
+    border: 1px solid cyan;
+}
+
+QLabel#labelSet {
+    font-family:  "Segoe UI";
+    color: cyan;
+    font-size: 16px;
+    font-weight: bold;
+    border: 1px solid #F0F8FF;
+    background-color: qlineargradient(spread:pad, x1:0, y1:0, x2:1, y2:1, stop:0 rgba(100, 100, 255, 255), stop:1 rgba(255, 100, 100, 255));
+
+}
+QLabel#text {
+    font-size: 16px;
+    color: cyan;
+}
+QLabel#notice[notice_level="normal"] {
+    color: green;
+    border-color: green;
+}
+QLabel#notice[notice_level="warning"] {
+    color: yellow;
+    border-color: yellow;
+}
+QLabel#notice[notice_level="error"] {
+    color: red;
+    border-color: red;
+}
+
+QPushButton#notice {
+
+    background-color: qlineargradient(spread:pad, x1:0, y1:0, x2:1, y2:1, stop:0 rgba(255, 100, 100, 255), stop:1 rgba(100, 100, 255, 255));
+
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    text-transform: uppercase;
+
+    border: 2px solid white;
+    border-radius: 15px;
+
+    padding: 10px 20px;
+
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.5);
+}
+
+QPushButton#notice:hover {
+    background-color: qlineargradient(spread:pad, x1:0, y1:0, x2:1, y2:1, stop:0 rgba(100, 100, 255, 255), stop:1 rgba(255, 100, 100, 255));
+    transform: scale(1.1);
+    transition: all 0.3s ease;
+    box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.7);
+}
+
+QPushButton#notice:pressed {
+
+    background-color: rgba(50, 50, 50, 255);
+
+    transform: scale(0.9);
+
+    transition: all 0.1s ease;
+}
+
+
+QPushButton#notice1 {
+    background-color: qlineargradient(spread:pad, x1:0, y1:0, x2:1, y2:1, stop:0 rgba(255,200,200,255), stop:1 rgba(150,100,255,255));
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    text-transform: uppercase;
+    border: 2px solid white;
+    border-radius: 15px;
+    padding: 10px 20px;
+    text-shadow: 10px 10px 10px rgba(0, 0, 0, 0.5);
+    box-shadow:
+        10px 10px 10px rgba(0, 0, 0, 0.4),
+        -10px 10px 10px rgba(255, 255, 255, 0.3);
+}
+
+QPushButton#notice1:hover {
+    background-color: qlineargradient(spread:pad, x1:0, y1:0, x2:1, y2:1, stop:0 rgba(150,100,255,255), stop:1 rgba(255,200,200,255));
+    transform: scale(1.1);
+    transition: all 0.3s ease;
+    box-shadow:
+        8px 8px 15px rgba(0, 0, 0, 0.5),
+        -8px -8px 15px rgba(255, 255, 255, 0.4);
+}
+
+QPushButton#notice1:pressed {
+    background-color: rgba(100,100,100,255);
+    transform: scale(0.9);
+    transition: all 0.1s ease;
+    box-shadow:
+        inset 5px 5px 10px rgba(0, 0, 0, 0.6),
+        inset -5px -5px 10px rgba(255, 255, 255, 0.2);
+}
